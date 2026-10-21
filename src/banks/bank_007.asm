@@ -11406,7 +11406,7 @@ Jump_007_7292:
     ld a, $24
     ld [$c90d], a
     ld a, $33
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ret
 
 

@@ -22,11 +22,18 @@
 00:0461 NextSeason
 00:047A NextYear
 00:0491 UpdateHourText_TBD
+00:05A6 DayTableRelated_TBD
+00:05A6 .data:3C
+00:05F6 SeasonTableRelated_TBD
+00:05F6 .data:8
 00:0732 SetCameraAndWindow_TBD
 00:075A SetCurrentPalettes_TBD
 00:0A27 CopyBCtoHLAddress_TBD
 00:0CC0 SetNextMapIndex
 00:0D6A NewGame
+00:0F63 SpringSeasonRelated_TBD
+00:0F69 SummerSeasonRelated_TBD
+00:0F6F AutumnSeasonRelated_TBD
 00:10A0 CheckCurrentMoney
 00:10C6 LimitMoney
 00:10D7 ResetMoney
@@ -41,7 +48,10 @@
 00:207E TurnOffScreen_TBD
 00:2099 ClearMem
 00:2331 MusicRelated_TBD
+00:23CF DoSomethingWithSeasonOrWeather_TBD
 00:23D5 SpawnDialogOrEvent
+; Cant describe much the following routine, is called from many event sources
+00:23D8 EventSeasonWeatherRelatedSwitchROMBankRAM_TBD 
 00:2FBE TileLoadRelated_TBD
 00:3222 LCDCInterruptHandler
 00:330A TimerOverflowInterruptHandler

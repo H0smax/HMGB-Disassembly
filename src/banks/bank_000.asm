@@ -1116,7 +1116,7 @@ Call_000_054a:
     ld l, a
     ld h, $00
     add hl, hl
-    ld de, $05a6
+    ld de, DayTableRelated_TBD
     add hl, de
     ld a, [hl+]
     ld [sPointerCurrentDayRelated_L], a
@@ -1172,70 +1172,19 @@ Jump_000_05a1:
     sbc d
     sbc e
     sbc h
-    ld a, [bc]
-    dec bc
-    ld a, [bc]
-    inc c
-    ld a, [bc]
-    dec c
-    ld a, [bc]
-    ld c, $0a
-    rrca
-    ld a, [bc]
-    ld a, [de]
-    ld a, [bc]
-    dec de
-    ld a, [bc]
-    inc e
-    ld a, [bc]
-    dec e
-    dec bc
-    ld a, [bc]
-    dec bc
-    dec bc
-    dec bc
-    inc c
-    dec bc
-    dec c
-    dec bc
-    ld c, $0b
-    rrca
-    dec bc
-    ld a, [de]
-    dec bc
-    dec de
-    dec bc
-    inc e
-    dec bc
-    dec e
-    inc c
-    ld a, [bc]
-    inc c
-    dec bc
-    inc c
-    inc c
-    inc c
-    dec c
-    inc c
-    ld c, $0c
-    rrca
-    inc c
-    ld a, [de]
-    inc c
-    dec de
-    inc c
-    inc e
-    inc c
-    dec e
-    dec c
-    ld a, [bc]
+
+DayTableRelated_TBD::
+    db $0a, $0b, $0a, $0c, $0a, $0d, $0a, $0e, $0a, $0f, $0a, $1a, $0a, $1b, $0a, $1c
+    db $0a, $1d, $0b, $0a, $0b, $0b, $0b, $0c, $0b, $0d, $0b, $0e, $0b, $0f, $0b, $1a
+    db $0b, $1b, $0b, $1c, $0b, $1d, $0c, $0a, $0c, $0b, $0c, $0c, $0c, $0d, $0c, $0e
+    db $0c, $0f, $0c, $1a, $0c, $1b, $0c, $1c, $0c, $1d, $0d, $0a
 
 Call_000_05e2:
     ld a, [sCurrentSeason]
     ld l, a
     ld h, $00
     add hl, hl
-    ld de, $05f6
+    ld de, SeasonTableRelated_TBD
     add hl, de
     ld a, [hl+]
     ld [sPointerCurrentSeasonRelated_L], a
@@ -1244,12 +1193,9 @@ Call_000_05e2:
     ret
 
 
-    ld d, b
-    add d
-    ld b, b
-    ld [hl-], a
-    nop
-    ld de, $7152
+SeasonTableRelated_TBD::
+    db $50, $82, $40, $32, $00, $11, $52, $71
+
     push af
     push bc
     push de
@@ -3206,48 +3152,48 @@ Call_000_0f40:
 
     ld a, [sCurrentSeason]
     cp $00
-    jr z, jr_000_0f63
+    jr z, SpringSeasonRelated_TBD
 
     cp $01
 
 Call_000_0f57:
-    jr z, jr_000_0f69
+    jr z, SummerSeasonRelated_TBD
 
     cp $02
-    jr z, jr_000_0f6f
+    jr z, AutumnSeasonRelated_TBD
 
     ld a, $13
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ret
 
 
-jr_000_0f63:
+SpringSeasonRelated_TBD::
     ld a, $08
     call Call_000_23d2
     ret
 
 
-jr_000_0f69:
+SummerSeasonRelated_TBD::
     ld a, $0b
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ret
 
 
-jr_000_0f6f:
+AutumnSeasonRelated_TBD::
     ld a, $0f
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ret
 
 
 jr_000_0f75:
     ld a, $40
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ret
 
 
 jr_000_0f7b:
     ld a, $41
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ret
 
 
@@ -7479,16 +7425,16 @@ jr_000_23ca:
     ret
 
 
-Call_000_23cf:
-    call Call_000_23d8
+DoSomethingWithSeasonOrWeather_TBD::
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
 
 Call_000_23d2:
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
 
 SpawnDialogOrEvent::
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
 
-Call_000_23d8:
+EventSeasonWeatherRelatedSwitchROMBankRAM_TBD::
     push bc
     push de
     push hl
@@ -13296,7 +13242,7 @@ Call_000_3edc:
     push de
     push bc
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     pop bc
     pop de
     pop hl
@@ -13331,7 +13277,7 @@ Call_000_3f00:
     ld a, $1b
 
 jr_000_3f0a:
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ret
 
 

@@ -6087,7 +6087,7 @@ Call_00f_62dd:
     ld a, $03
     ldh [rIE], a
     ld a, $17
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ld a, $ff
     ld [$cb52], a
     xor a
@@ -6173,7 +6173,7 @@ Call_00f_64a1:
     ret nz
 
     ld a, $34
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ret
 
 

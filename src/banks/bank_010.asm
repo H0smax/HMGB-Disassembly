@@ -100,7 +100,7 @@ jr_010_40b9:
     ld a, $03
     ldh [rIE], a
     ld a, $2a
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ret
 
 
@@ -469,7 +469,7 @@ jr_010_42c2:
     ret nz
 
     ld a, $34
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ret
 
 
@@ -3166,7 +3166,7 @@ Jump_010_4ff7:
 
 jr_010_5028:
     ld a, $2a
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
 
 jr_010_502d:
     inc [hl]

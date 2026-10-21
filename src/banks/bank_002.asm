@@ -3602,7 +3602,7 @@ Call_002_53d2:
     jr nz, jr_002_53e5
 
     ld a, $34
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
 
 jr_002_53e5:
     ldh a, [hPressedButtons_TBD]

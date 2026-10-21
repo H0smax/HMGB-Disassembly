@@ -184,7 +184,7 @@ Call_005_412b:
     xor a
     ld [hl], a
     ld a, $35
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, [$cb33]
     dec a
     ld h, $00
@@ -3521,7 +3521,7 @@ Call_005_5060:
 
 jr_005_5142:
     ld a, $35
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld hl, $50ea
     jr jr_005_514f
 

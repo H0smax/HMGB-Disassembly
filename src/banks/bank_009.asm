@@ -78,7 +78,7 @@ jr_009_4066:
     ld bc, $00a0
     call ClearMem
     ld a, $54
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ld a, $83
     ld [$c0a2], a
     ld a, $00
@@ -394,7 +394,7 @@ jr_009_41d7:
 
 jr_009_4218:
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, [hl+]
     ld h, [hl]
     ld l, a
@@ -2401,7 +2401,7 @@ jr_009_4bc6:
     pop af
     ld [wItemToBuyIndex], a
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, [hl+]
     ld h, [hl]
     ld l, a
@@ -2414,7 +2414,7 @@ jr_009_4be9:
     pop af
     ld [wItemToBuyIndex], a
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     inc hl
     inc hl
     ld a, [hl+]
@@ -2446,7 +2446,7 @@ jr_009_4bff:
     pop af
     ld [wItemToBuyIndex], a
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, [hl+]
     ld h, [hl]
     ld l, a
@@ -2459,7 +2459,7 @@ jr_009_4c21:
     pop af
     ld [wItemToBuyIndex], a
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     inc hl
     inc hl
     ld a, [hl+]
@@ -4164,7 +4164,7 @@ Call_009_53c2:
     ld bc, $00a0
     call ClearMem
     ld a, $54
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ld a, $c3
     ld [$c0a2], a
     ld a, $00
@@ -4243,7 +4243,7 @@ jr_009_54d0:
     ld bc, $00a0
     call ClearMem
     ld a, $54
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ld a, $83
     ld [$c0a2], a
     ld a, $00
@@ -4371,7 +4371,7 @@ Call_009_5599:
     ld a, $1d
     ld [wTransitionRelated_TBD], a
     ld a, $22
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ret
 
 
@@ -5233,7 +5233,7 @@ jr_009_5af5:
     res 0, a
     ld [bc], a
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     xor a
     ld [$cd67], a
 
@@ -5251,7 +5251,7 @@ jr_009_5b09:
     set 0, a
     ld [bc], a
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     xor a
     ld [$cd67], a
 
@@ -5269,7 +5269,7 @@ jr_009_5b1d:
     res 1, a
     ld [bc], a
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     xor a
     ld [$cd67], a
 
@@ -5287,7 +5287,7 @@ jr_009_5b31:
     set 1, a
     ld [bc], a
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     xor a
     ld [$cd67], a
 
@@ -6638,7 +6638,7 @@ jr_009_618d:
     xor a
     ld [$cd67], a
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     inc hl
     inc hl
     ld a, [hl+]
@@ -6660,7 +6660,7 @@ jr_009_61a6:
     xor a
     ld [$cd67], a
     ld a, $48
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     inc hl
     inc hl
     ld a, [hl+]
@@ -6897,7 +6897,7 @@ jr_009_62c2:
     ldh [hCameraY], a
     ldh [hCameraX], a
     ld a, $4d
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ld a, $87
     ld [$c0a2], a
     ld a, $06
@@ -8037,7 +8037,7 @@ jr_009_6803:
     ld h, b
     ld l, c
     ld a, $1e
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ret
 
 
@@ -8604,7 +8604,7 @@ jr_009_69fb:
     call MusicRelated_TBD
     pop bc
     ld a, b
-    call Call_000_23cf
+    call DoSomethingWithSeasonOrWeather_TBD
     ret
 
 
@@ -8625,7 +8625,7 @@ jr_009_6ad2:
 
 jr_009_6ad7:
     ld a, b
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ret
 
 

@@ -351,7 +351,7 @@ jr_004_42b8:
     jr nz, jr_004_42d4
 
     ld a, $34
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
 
 jr_004_42d4:
     ret
@@ -1998,7 +1998,7 @@ jr_004_4c65:
     ld a, $74
     call $16e3
     ld a, $35
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $1a
     ld [$c912], a
     ld a, $03
@@ -2012,7 +2012,7 @@ jr_004_4ca9:
     ld a, $75
     call $16e3
     ld a, $35
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $1a
     ld [$c912], a
     ld a, $03
@@ -2080,7 +2080,7 @@ jr_004_4cec:
     ld a, $73
     call $16e3
     ld a, $35
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $1a
     ld [$c912], a
     ld a, $03
@@ -2299,7 +2299,7 @@ Jump_004_4e4d:
     ld a, $19
     call $16e3
     ld a, $35
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $1a
     ld [$c912], a
     ld a, $03
@@ -2365,7 +2365,7 @@ jr_004_4eed:
     ld a, $29
     call $16e3
     ld a, $35
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $1a
     ld [$c912], a
     ld a, $03
@@ -2393,7 +2393,7 @@ Jump_004_4f10:
     ld a, $71
     call $16e3
     ld a, $35
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $1a
     ld [$c912], a
     ld a, $03
@@ -2539,7 +2539,7 @@ Call_004_4f6c:
     ld a, $33
     call $16e3
     ld a, $36
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     ret
@@ -2560,7 +2560,7 @@ Call_004_4f6c:
     ld a, $1c
     call $16e3
     ld a, $36
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     ret
@@ -2570,7 +2570,7 @@ jr_004_5013:
     ld a, $19
     call $16e3
     ld a, $36
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     call Call_004_5836
@@ -2711,7 +2711,7 @@ jr_004_50e0:
     ld a, $2a
     call $16e3
     ld a, $36
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     ret
@@ -2721,7 +2721,7 @@ jr_004_5115:
     ld a, $29
     call $16e3
     ld a, $36
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     call Call_004_5836
@@ -2755,7 +2755,7 @@ jr_004_5115:
     ld a, $72
     call $16e3
     ld a, $36
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     ret
@@ -2765,7 +2765,7 @@ jr_004_5163:
     ld a, $71
     call $16e3
     ld a, $36
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     call Call_004_5836
@@ -2803,7 +2803,7 @@ jr_004_5163:
     ld [$cb4a], a
     ld [$c620], a
     ld a, $36
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     ld a, [$cc4a]
@@ -2957,7 +2957,7 @@ jr_004_5267:
     ld [$cb4a], a
     ld [$c620], a
     ld a, $36
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     ld a, [$cc4a]
@@ -3097,7 +3097,7 @@ jr_004_5267:
     ld [$cb4a], a
     ld [$c620], a
     ld a, $36
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     ld a, [$cc4a]
@@ -3941,7 +3941,7 @@ Jump_004_57d5:
 
 jr_004_5820:
     ld a, $35
-    call Call_000_23d8
+    call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $1a
     ld [$c912], a
     ld a, $03
