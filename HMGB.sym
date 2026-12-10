@@ -67,6 +67,11 @@
 01:427B MoveToAnimalShop_TBD
 01:425E GoToInterior_TBD
 01:4298 MoveToHouse2_TBD
+01:44EF CollisionRelatedFarm_Down_TBD
+01:454D CollisionRelatedFarm_Up_TBD
+01:45AE CollisionRelatedFarm_Left_TBD
+01:460F CollisionRelatedFarm_Right_TBD
+01:46A8 LookWhileRun_TBD
 
 ; BANK 2
 02:56FA GoToFarmFromHouse

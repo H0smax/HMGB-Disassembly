@@ -534,19 +534,19 @@ jr_001_43d8:
 jr_001_43e2:
     ldh a, [hPressedButtons_TBD]
     and $80
-    jp nz, Jump_001_44ef
+    jp nz, CollisionRelatedFarm_Down_TBD
 
     ldh a, [hPressedButtons_TBD]
     and $40
-    jp nz, Jump_001_454d
+    jp nz, CollisionRelatedFarm_Up_TBD
 
     ldh a, [hPressedButtons_TBD]
     and $20
-    jp nz, Jump_001_45ae
+    jp nz, CollisionRelatedFarm_Left_TBD
 
     ldh a, [hPressedButtons_TBD]
     and $10
-    jp nz, Jump_001_460f
+    jp nz, CollisionRelatedFarm_Right_TBD
 
     ld a, [$c912]
     or a
@@ -764,7 +764,7 @@ jr_001_44e6:
     ret
 
 
-Jump_001_44ef:
+CollisionRelatedFarm_Down_TBD::
     ld a, [$cb84]
     or a
     jp nz, Jump_001_466d
@@ -821,7 +821,7 @@ jr_001_4549:
     ret
 
 
-Jump_001_454d:
+CollisionRelatedFarm_Up_TBD::
     ld a, [$cb84]
     or a
     jp nz, Jump_001_466d
@@ -879,7 +879,7 @@ jr_001_45a7:
     ret
 
 
-Jump_001_45ae:
+CollisionRelatedFarm_Left_TBD::
     ld a, [$cb84]
     or a
     jp nz, Jump_001_466d
@@ -937,7 +937,7 @@ jr_001_4608:
     ret
 
 
-Jump_001_460f:
+CollisionRelatedFarm_Right_TBD::
     ld a, [$cb84]
     or a
     jp nz, Jump_001_466d
@@ -1028,20 +1028,20 @@ jr_001_4680:
 
 jr_001_469a:
     ld a, $00
-    jr jr_001_46a8
+    jr LookWhileRun_TBD
 
 jr_001_469e:
     ld a, $01
-    jr jr_001_46a8
+    jr LookWhileRun_TBD
 
 jr_001_46a2:
     ld a, $02
-    jr jr_001_46a8
+    jr LookWhileRun_TBD
 
 jr_001_46a6:
     ld a, $03
 
-jr_001_46a8:
+LookWhileRun_TBD::
     ld hl, $c60d
     ld [hl], a
     xor a
@@ -1062,7 +1062,7 @@ jr_001_46b6:
 
     ld a, [wGrabbingDog3]
     or a
-    jp nz, Jump_001_454d
+    jp nz, CollisionRelatedFarm_Up_TBD
 
     ld a, $02
     call Call_000_166a
@@ -1163,7 +1163,7 @@ jr_001_4769:
 Jump_001_476d:
     ld a, [wGrabbingDog3]
     or a
-    jp nz, Jump_001_44ef
+    jp nz, CollisionRelatedFarm_Down_TBD
 
     ld a, $02
     call Call_000_166a
@@ -1263,7 +1263,7 @@ jr_001_480b:
 Jump_001_480f:
     ld a, [wGrabbingDog3]
     or a
-    jp nz, Jump_001_45ae
+    jp nz, CollisionRelatedFarm_Left_TBD
 
     ld a, $02
     call Call_000_166a
@@ -1364,7 +1364,7 @@ jr_001_48b0:
 Jump_001_48b4:
     ld a, [wGrabbingDog3]
     or a
-    jp nz, Jump_001_460f
+    jp nz, CollisionRelatedFarm_Right_TBD
 
     ld a, $02
     call Call_000_166a
