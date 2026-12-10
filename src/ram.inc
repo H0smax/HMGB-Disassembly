@@ -34,6 +34,9 @@ DEF wPlayerXPosition EQU $c60a
 DEF wCurrentTool EQU $c622
 DEF wGrabbingDog_TBD EQU $c7a0
 DEF wMapOffset_TBD EQU $c90f
+DEF wCollisionRelated_TBD EQU $cb30
+DEF wCollisionRelated_2_TBD EQU $cb32
+DEF wCollisionRelated_3_TBD EQU $cb34
 DEF wTVRelated_TBD EQU $cb4c
 DEF wTransitionRelated_TBD EQU $cb4e
 DEF wTransitionRelated2_TBD EQU $cb4f

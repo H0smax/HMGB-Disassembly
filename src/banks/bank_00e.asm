@@ -382,9 +382,9 @@ Jump_00e_4298:
     ret nz
 
     call Call_000_150b
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_42cd
@@ -395,7 +395,7 @@ Jump_00e_4298:
     and $01
     jp z, Jump_00e_437c
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_438f
 
@@ -418,9 +418,9 @@ Jump_00e_42d1:
     ret nz
 
     call Call_000_151d
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_4306
@@ -431,7 +431,7 @@ Jump_00e_42d1:
     and $01
     jp z, Jump_00e_43a2
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_43b5
 
@@ -454,9 +454,9 @@ Jump_00e_430a:
     ret nz
 
     call Call_000_1526
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_433f
@@ -467,7 +467,7 @@ Jump_00e_430a:
     and $01
     jp z, Jump_00e_43a2
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_43b5
 
@@ -490,9 +490,9 @@ Jump_00e_4343:
     ret nz
 
     call Call_000_1514
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_4378
@@ -503,7 +503,7 @@ Jump_00e_4343:
     and $01
     jp z, Jump_00e_437c
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_438f
 
@@ -516,12 +516,12 @@ jr_00e_4378:
 
 
 Jump_00e_437c:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_151d
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -530,12 +530,12 @@ Jump_00e_437c:
 
 
 Jump_00e_438f:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_1526
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -544,12 +544,12 @@ Jump_00e_438f:
 
 
 Jump_00e_43a2:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_1514
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -558,12 +558,12 @@ Jump_00e_43a2:
 
 
 Jump_00e_43b5:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_150b
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -730,7 +730,7 @@ Call_00e_4487:
     or b
     ret nz
 
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret z
 
@@ -2737,9 +2737,9 @@ jr_00e_5004:
     ret nz
 
     call Call_000_1514
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_5044
@@ -2750,7 +2750,7 @@ jr_00e_5004:
     and $01
     jp z, Jump_00e_437c
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_438f
 
@@ -2772,9 +2772,9 @@ jr_00e_504b:
     ret nz
 
     call Call_000_150b
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_507b
@@ -2785,7 +2785,7 @@ jr_00e_504b:
     and $01
     jp z, Jump_00e_437c
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_438f
 
@@ -2807,9 +2807,9 @@ jr_00e_5082:
     ret nz
 
     call Call_000_151d
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_50b2
@@ -2820,7 +2820,7 @@ jr_00e_5082:
     and $01
     jp z, Jump_00e_43a2
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_43b5
 
@@ -2842,9 +2842,9 @@ Jump_00e_50b9:
     ret nz
 
     call Call_000_1526
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_50e9
@@ -2855,7 +2855,7 @@ Jump_00e_50b9:
     and $01
     jp z, Jump_00e_43a2
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_43b5
 
@@ -3997,7 +3997,7 @@ Jump_00e_5764:
     ret nc
 
     call Call_000_150b
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -4011,7 +4011,7 @@ Jump_00e_5781:
     ld a, $20
     call Call_000_166a
     call Call_000_1514
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -4025,7 +4025,7 @@ Jump_00e_5798:
     ld a, $20
     call Call_000_166a
     call Call_000_151d
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -4043,7 +4043,7 @@ Jump_00e_57b5:
     ld a, $20
     call Call_000_166a
     call Call_000_1526
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -4057,9 +4057,9 @@ Jump_00e_57cc:
     ld a, $01
     call Call_000_166a
     call Call_000_150b
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_57f9
@@ -4070,7 +4070,7 @@ Jump_00e_57cc:
     and $01
     jp z, Jump_00e_5896
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_58a9
 
@@ -4088,9 +4088,9 @@ Jump_00e_57fd:
     ld a, $01
     call Call_000_166a
     call Call_000_151d
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_582a
@@ -4101,7 +4101,7 @@ Jump_00e_57fd:
     and $01
     jp z, Jump_00e_58bc
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_58cf
 
@@ -4119,9 +4119,9 @@ Jump_00e_582e:
     ld a, $01
     call Call_000_166a
     call Call_000_1526
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_585b
@@ -4132,7 +4132,7 @@ Jump_00e_582e:
     and $01
     jp z, Jump_00e_58bc
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_58cf
 
@@ -4154,9 +4154,9 @@ Jump_00e_5865:
     ld a, $01
     call Call_000_166a
     call Call_000_1514
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_5892
@@ -4167,7 +4167,7 @@ Jump_00e_5865:
     and $01
     jp z, Jump_00e_5896
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_58a9
 
@@ -4180,12 +4180,12 @@ jr_00e_5892:
 
 
 Jump_00e_5896:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_151d
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -4194,12 +4194,12 @@ Jump_00e_5896:
 
 
 Jump_00e_58a9:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_1526
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -4208,12 +4208,12 @@ Jump_00e_58a9:
 
 
 Jump_00e_58bc:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_1514
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -4222,12 +4222,12 @@ Jump_00e_58bc:
 
 
 Jump_00e_58cf:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_150b
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -4441,9 +4441,9 @@ jr_00e_59d0:
     ld a, $02
     call Call_000_166a
     call Call_000_1514
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_5a08
@@ -4454,7 +4454,7 @@ jr_00e_59d0:
     and $01
     jp z, Jump_00e_5896
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_58a9
 
@@ -4471,9 +4471,9 @@ jr_00e_5a0f:
     ld a, $02
     call Call_000_166a
     call Call_000_150b
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_5a37
@@ -4484,7 +4484,7 @@ jr_00e_5a0f:
     and $01
     jp z, Jump_00e_5896
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_58a9
 
@@ -4501,9 +4501,9 @@ jr_00e_5a3e:
     ld a, $02
     call Call_000_166a
     call Call_000_151d
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_5a66
@@ -4514,7 +4514,7 @@ jr_00e_5a3e:
     and $01
     jp z, Jump_00e_58bc
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_58cf
 
@@ -4531,9 +4531,9 @@ Jump_00e_5a6d:
     ld a, $02
     call Call_000_166a
     call Call_000_1526
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_5a95
@@ -4544,7 +4544,7 @@ Jump_00e_5a6d:
     and $01
     jp z, Jump_00e_58bc
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_58cf
 
@@ -4862,9 +4862,9 @@ Jump_00e_5cb1:
     ret nz
 
     call Call_000_150b
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_5ce6
@@ -4875,7 +4875,7 @@ Jump_00e_5cb1:
     and $01
     jp z, Jump_00e_437c
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_438f
 
@@ -4898,9 +4898,9 @@ Jump_00e_5cea:
     ret nz
 
     call Call_000_151d
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_5d1f
@@ -4911,7 +4911,7 @@ Jump_00e_5cea:
     and $01
     jp z, Jump_00e_5d95
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_5da8
 
@@ -4934,9 +4934,9 @@ Jump_00e_5d23:
     ret nz
 
     call Call_000_1526
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_5d58
@@ -4947,7 +4947,7 @@ Jump_00e_5d23:
     and $01
     jp z, Jump_00e_5d95
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_5da8
 
@@ -4970,9 +4970,9 @@ Jump_00e_5d5c:
     ret nz
 
     call Call_000_1514
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_5d91
@@ -4983,7 +4983,7 @@ Jump_00e_5d5c:
     and $01
     jp z, Jump_00e_437c
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_438f
 
@@ -4996,12 +4996,12 @@ jr_00e_5d91:
 
 
 Jump_00e_5d95:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_1514
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -5010,12 +5010,12 @@ Jump_00e_5d95:
 
 
 Jump_00e_5da8:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_150b
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -5474,9 +5474,9 @@ jr_00e_6035:
     ret nz
 
     call Call_000_1514
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_6075
@@ -5487,7 +5487,7 @@ jr_00e_6035:
     and $01
     jp z, Jump_00e_437c
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_438f
 
@@ -5509,9 +5509,9 @@ jr_00e_607c:
     ret nz
 
     call Call_000_150b
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_60ac
@@ -5522,7 +5522,7 @@ jr_00e_607c:
     and $01
     jp z, Jump_00e_437c
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_438f
 
@@ -5544,9 +5544,9 @@ jr_00e_60b3:
     ret nz
 
     call Call_000_151d
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_60e3
@@ -5557,7 +5557,7 @@ jr_00e_60b3:
     and $01
     jp z, Jump_00e_5d95
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_5da8
 
@@ -5579,9 +5579,9 @@ Jump_00e_60ea:
     ret nz
 
     call Call_000_1526
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_611a
@@ -5592,7 +5592,7 @@ Jump_00e_60ea:
     and $01
     jp z, Jump_00e_5d95
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_5da8
 
@@ -5850,9 +5850,9 @@ Jump_00e_62e6:
     ret nz
 
     call Call_000_150b
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_631b
@@ -5863,7 +5863,7 @@ Jump_00e_62e6:
     and $01
     jp z, Jump_00e_63ca
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_63dd
 
@@ -5886,9 +5886,9 @@ Jump_00e_631f:
     ret nz
 
     call Call_000_151d
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_6354
@@ -5899,7 +5899,7 @@ Jump_00e_631f:
     and $01
     jp z, Jump_00e_63f0
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_6403
 
@@ -5922,9 +5922,9 @@ Jump_00e_6358:
     ret nz
 
     call Call_000_1526
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_638d
@@ -5935,7 +5935,7 @@ Jump_00e_6358:
     and $01
     jp z, Jump_00e_63f0
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_6403
 
@@ -5958,9 +5958,9 @@ Jump_00e_6391:
     ret nz
 
     call Call_000_1514
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_63c6
@@ -5971,7 +5971,7 @@ Jump_00e_6391:
     and $01
     jp z, Jump_00e_63ca
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_63dd
 
@@ -5984,12 +5984,12 @@ jr_00e_63c6:
 
 
 Jump_00e_63ca:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_151d
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -5998,12 +5998,12 @@ Jump_00e_63ca:
 
 
 Jump_00e_63dd:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_1526
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -6012,12 +6012,12 @@ Jump_00e_63dd:
 
 
 Jump_00e_63f0:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_1514
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -6026,12 +6026,12 @@ Jump_00e_63f0:
 
 
 Jump_00e_6403:
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
     call Call_000_150b
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     ret nz
 
@@ -6251,9 +6251,9 @@ jr_00e_6504:
     ret nz
 
     call Call_000_1514
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_6544
@@ -6264,7 +6264,7 @@ jr_00e_6504:
     and $01
     jp z, Jump_00e_63ca
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_63dd
 
@@ -6286,9 +6286,9 @@ jr_00e_654b:
     ret nz
 
     call Call_000_150b
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_657b
@@ -6299,7 +6299,7 @@ jr_00e_654b:
     and $01
     jp z, Jump_00e_63ca
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_63dd
 
@@ -6321,9 +6321,9 @@ jr_00e_6582:
     ret nz
 
     call Call_000_151d
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_65b2
@@ -6334,7 +6334,7 @@ jr_00e_6582:
     and $01
     jp z, Jump_00e_63f0
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_6403
 
@@ -6356,9 +6356,9 @@ Jump_00e_65b9:
     ret nz
 
     call Call_000_1526
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     ld b, a
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     or b
     and $01
     jr z, jr_00e_65e9
@@ -6369,7 +6369,7 @@ Jump_00e_65b9:
     and $01
     jp z, Jump_00e_63f0
 
-    ld a, [$cb32]
+    ld a, [wCollisionRelated_2_TBD]
     and $01
     jp z, Jump_00e_6403
 

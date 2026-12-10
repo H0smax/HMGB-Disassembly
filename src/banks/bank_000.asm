@@ -3202,11 +3202,11 @@ Call_000_0f81:
 
 Jump_000_0f82:
     ld [$cb2f], a
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ld [$cb31], a
-    ld [$cb32], a
+    ld [wCollisionRelated_2_TBD], a
     ld [$cb33], a
-    ld [$cb34], a
+    ld [wCollisionRelated_3_TBD], a
     ld [$cb37], a
     ld [$cb38], a
     ld [$cb39], a

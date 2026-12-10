@@ -160,7 +160,7 @@ Call_005_412b:
     cp $01
     ret nz
 
-    ld a, [$cb34]
+    ld a, [wCollisionRelated_3_TBD]
     and $01
     jp z, Jump_005_4295
 
@@ -369,7 +369,7 @@ Jump_005_426d:
 jr_005_426d:
     xor a
     ld [$c90e], a
-    ld [$cb34], a
+    ld [wCollisionRelated_3_TBD], a
     push bc
     ld a, $03
     call Call_000_166a
@@ -3678,7 +3678,7 @@ jr_005_517e:
     ld a, [hl+]
     ld [$cb2f], a
     ld a, [hl+]
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     pop hl
     push hl
     ldh a, [$ffa5]
@@ -3696,7 +3696,7 @@ jr_005_517e:
     ld a, [hl+]
     ld [$cb31], a
     ld a, [hl+]
-    ld [$cb32], a
+    ld [wCollisionRelated_2_TBD], a
     pop hl
     ldh a, [hCharacterAnimationIndex_1_TBD]
     sla a
@@ -3717,7 +3717,7 @@ jr_005_517e:
     ld a, [hl+]
     ld [$cb33], a
     ld a, [hl+]
-    ld [$cb34], a
+    ld [wCollisionRelated_3_TBD], a
     ret
 
 
@@ -3800,7 +3800,7 @@ jr_005_517e:
     ld a, [hl+]
     ld [$cb2f], a
     ld a, [hl+]
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     pop hl
     push hl
     ldh a, [$ffa5]
@@ -3818,7 +3818,7 @@ jr_005_517e:
     ld a, [hl+]
     ld [$cb31], a
     ld a, [hl+]
-    ld [$cb32], a
+    ld [wCollisionRelated_2_TBD], a
     pop hl
     ldh a, [hCharacterAnimationIndex_1_TBD]
     sla a
@@ -3839,7 +3839,7 @@ jr_005_517e:
     ld a, [hl+]
     ld [$cb33], a
     ld a, [hl+]
-    ld [$cb34], a
+    ld [wCollisionRelated_3_TBD], a
     ld a, [$cb84]
     or a
     call nz, Call_005_535f
@@ -3853,7 +3853,7 @@ jr_005_517e:
 
 
 Call_005_535f:
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     and $80
     ret z
 
@@ -3862,7 +3862,7 @@ Call_005_535f:
     jr nz, jr_005_5372
 
     ld a, $01
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ret
 
 
@@ -3871,7 +3871,7 @@ jr_005_5372:
     jr nz, jr_005_537c
 
     ld a, $01
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ret
 
 
@@ -3880,7 +3880,7 @@ jr_005_537c:
     jr nz, jr_005_5386
 
     ld a, $01
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ret
 
 
@@ -3889,7 +3889,7 @@ jr_005_5386:
     jr nz, jr_005_5390
 
     ld a, $01
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ret
 
 
@@ -3898,12 +3898,12 @@ jr_005_5390:
     ret nz
 
     ld a, $01
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ret
 
 
 Call_005_5399:
-    ld a, [$cb30]
+    ld a, [wCollisionRelated_TBD]
     and $80
     ret z
 
@@ -3912,7 +3912,7 @@ Call_005_5399:
     jr nz, jr_005_53ac
 
     ld a, $01
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ret
 
 
@@ -3921,7 +3921,7 @@ jr_005_53ac:
     jr nz, jr_005_53b6
 
     ld a, $01
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ret
 
 
@@ -3930,7 +3930,7 @@ jr_005_53b6:
     ret nz
 
     ld a, $01
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ret
 
 
@@ -4021,7 +4021,7 @@ jr_005_53b6:
     ld a, [hl+]
     ld [$cb2f], a
     ld a, [hl+]
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ldh a, [$ffa5]
     ld c, a
     ld a, [$b90c]
@@ -4041,7 +4041,7 @@ jr_005_53b6:
     ld a, [hl+]
     ld [$cb31], a
     ld a, [hl+]
-    ld [$cb32], a
+    ld [wCollisionRelated_2_TBD], a
     ldh a, [hCharacterAnimationIndex_1_TBD]
     ld c, a
     ld a, [$b90c]
@@ -4064,7 +4064,7 @@ jr_005_53b6:
     ld a, [hl+]
     ld [$cb33], a
     ld a, [hl+]
-    ld [$cb34], a
+    ld [wCollisionRelated_3_TBD], a
     ret
 
 
@@ -4152,7 +4152,7 @@ jr_005_53b6:
     ld a, [hl+]
     ld [$cb2f], a
     ld a, [hl+]
-    ld [$cb30], a
+    ld [wCollisionRelated_TBD], a
     ldh a, [$ffa5]
     ld c, a
     ld a, [$b90c]
@@ -4172,7 +4172,7 @@ jr_005_53b6:
     ld a, [hl+]
     ld [$cb31], a
     ld a, [hl+]
-    ld [$cb32], a
+    ld [wCollisionRelated_2_TBD], a
     ldh a, [hCharacterAnimationIndex_1_TBD]
     ld c, a
     ld a, [$b90c]
@@ -4195,7 +4195,7 @@ jr_005_53b6:
     ld a, [hl+]
     ld [$cb33], a
     ld a, [hl+]
-    ld [$cb34], a
+    ld [wCollisionRelated_3_TBD], a
     ret
 
 

@@ -176,6 +176,9 @@
 00:C622 wCurrentTool
 00:C7A0 wGrabbingDog_TBD
 00:C90F wMapOffset_TBD
+00:CB30 wCollisionRelated_TBD
+00:CB32 wCollisionRelated_2_TBD
+00:CB34 wCollisionRelated_3_TBD
 00:CB4C wTVRelated_TBD
 00:CB4E wTransitionRelated_TBD
 00:CB4F wTransitionRelated2_TBD
