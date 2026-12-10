@@ -894,7 +894,7 @@ jr_003_458c:
 
 jr_003_4596:
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00
@@ -1228,10 +1228,10 @@ jr_003_4777:
     ld [$cc17], a
     ld [$cc16], a
     ld [$cc19], a
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     ld [$cc1a], a
     ld a, $02
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld a, [$cc18]
     or a
     jr z, jr_003_47c3
@@ -1239,7 +1239,7 @@ jr_003_4777:
     xor a
     ld [$cc18], a
     ld a, $29
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $61
     call $16e3
     ld a, $35
@@ -1262,7 +1262,7 @@ jr_003_47c3:
     xor a
     ld [$cc18], a
     ld a, $2a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $64
     call $16e3
     ld a, $35
@@ -1338,7 +1338,7 @@ Jump_003_4822:
     ld l, c
     ld c, b
     ld a, [$cc1a]
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld a, $02
     ld [$cc1a], a
     xor a
@@ -1347,19 +1347,19 @@ Jump_003_4822:
 
 
     ld a, $21
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $27
     call $16e3
     jr jr_003_4873
 
     ld a, $22
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $25
     call $16e3
     jr jr_003_4873
 
     ld a, $23
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $23
     call $16e3
 
@@ -1405,7 +1405,7 @@ Call_003_4889:
     jp z, Jump_003_4cfb
 
 jr_003_48b6:
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     ld hl, $b8f8
     add l
     ld l, a
@@ -1419,7 +1419,7 @@ jr_003_48b6:
     ld hl, $5231
     ld a, $01
     call Call_000_1f96
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     cp $00
     jr nz, jr_003_48dc
 
@@ -1543,10 +1543,10 @@ jr_003_494d:
 
     set 1, a
     ld [hl], a
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     ld [$cc1a], a
     ld a, $02
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld a, $ff
     ld [$cc19], a
     ldh a, [$ffaa]
@@ -1855,7 +1855,7 @@ Jump_003_4b43:
 
 
 Jump_003_4b47:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     jp nz, Jump_003_4dd0
 
@@ -2141,7 +2141,7 @@ Jump_003_4cf0:
 
 Jump_003_4cfb:
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     cp $02
     jr z, jr_003_4d43
 
@@ -2160,7 +2160,7 @@ Jump_003_4cfb:
     ld a, $10
     ld [$b8f8], a
     xor a
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     jr jr_003_4d61
 
 jr_003_4d29:
@@ -2172,7 +2172,7 @@ jr_003_4d29:
     ld a, $10
     ld [$b8f9], a
     ld a, $01
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     jr jr_003_4d61
 
 jr_003_4d43:
@@ -2188,7 +2188,7 @@ jr_003_4d43:
     ld a, $10
     ld [$b8f8], a
     xor a
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
 
 jr_003_4d61:
     xor a
@@ -2237,7 +2237,7 @@ Jump_003_4da0:
     ld [$b93a], a
     call Call_000_104c
     ld a, $20
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $19
     call $16e3
     ld a, $35
@@ -2255,7 +2255,7 @@ Jump_003_4dd0:
 
 
 Call_003_4dd4:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     ld hl, $4ddb
     rst RST_00
     ld sp, $324e
@@ -2314,7 +2314,7 @@ Call_003_4dd4:
     ld a, $15
     call Call_000_166a
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $33
     call $16e3
     ld a, $36
@@ -2347,7 +2347,7 @@ Call_003_4dd4:
     jr z, jr_003_4e7d
 
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $1c
     call $16e3
     ld a, $36
@@ -2383,7 +2383,7 @@ Jump_003_4e8c:
     cp $0f
     jr z, jr_003_4eeb
 
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     cp $20
     ld a, $05
     ld [$cc20], a
@@ -2431,7 +2431,7 @@ jr_003_4eeb:
 
 jr_003_4ef8:
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00
@@ -2446,7 +2446,7 @@ jr_003_4ef8:
     xor a
     ld [$cc17], a
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ret
 
@@ -2457,7 +2457,7 @@ jr_003_4f1a:
     xor a
     ld [$cc17], a
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ret
 
@@ -2469,19 +2469,19 @@ jr_003_4f2c:
     ld [$cc16], a
     xor a
     ld [$cc17], a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ret
 
 
     ld a, [$cc1a]
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld a, $02
     ld [$cc1a], a
     ld a, $15
     call Call_000_166a
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     call Call_003_5653
     ld a, [de]
     cp $02
@@ -2548,13 +2548,13 @@ jr_003_4f89:
 
 
     ld a, [$cc1a]
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld a, $02
     ld [$cc1a], a
     ld a, $15
     call Call_000_166a
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     call Call_003_5653
     ld a, [de]
     cp $02
@@ -2619,13 +2619,13 @@ jr_003_5002:
 
 
     ld a, [$cc1a]
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld a, $02
     ld [$cc1a], a
     ld a, $15
     call Call_000_166a
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     call Call_003_5653
     ld a, [de]
     cp $02
@@ -2690,13 +2690,13 @@ jr_003_507c:
 
 
     ld a, [$cc1a]
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld a, $02
     ld [$cc1a], a
     ld a, $15
     call Call_000_166a
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     call Call_003_5653
     ld a, [de]
     cp $02
@@ -2727,13 +2727,13 @@ jr_003_50d8:
 
 
     ld a, [$cc1a]
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld a, $02
     ld [$cc1a], a
     ld a, $15
     call Call_000_166a
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     call Call_003_5653
     ld a, [de]
     cp $02
@@ -2769,7 +2769,7 @@ Jump_003_5136:
     xor a
     ld [$cc18], a
     ld [$cc17], a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ret
 
@@ -2781,7 +2781,7 @@ Jump_003_5149:
     ld [$cc18], a
     xor a
     ld [$cc17], a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ret
 
@@ -3451,7 +3451,7 @@ jr_003_5508:
 
 
 jr_003_550f:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     ret nz
 
@@ -3662,7 +3662,7 @@ jr_003_5613:
 
 
 Call_003_561a:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     ret nz
 

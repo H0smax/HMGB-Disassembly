@@ -2943,7 +2943,7 @@ NewGame::
     ld a, $ff
     ld [$b8fa], a
     ld a, $02
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld a, $00
     ld [$b901], a
     ld a, $16
@@ -5004,7 +5004,7 @@ Call_000_191c:
 
 
 Call_000_1925:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     ret nz
 
@@ -5022,7 +5022,7 @@ Call_000_1925:
     ld [$c912], a
     ld a, $21
     call Call_000_152f
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     inc a
     cp $03
     jr nz, jr_000_194c
@@ -5030,7 +5030,7 @@ Call_000_1925:
     xor a
 
 jr_000_194c:
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld hl, $b8f8
     add l
     ld l, a
@@ -5115,7 +5115,7 @@ Jump_000_19af:
     jr nz, jr_000_19f4
 
     xor a
-    ld [$cb89], a
+    ld [wIsDogInFront_TBD], a
     ld a, [wGrabbingDog_TBD]
     or a
     ret z
@@ -5169,13 +5169,13 @@ jr_000_19eb:
 
 jr_000_19ee:
     ld a, $01
-    ld [$cb89], a
+    ld [wIsDogInFront_TBD], a
     ret
 
 
 jr_000_19f4:
     xor a
-    ld [$cb89], a
+    ld [wIsDogInFront_TBD], a
     ret
 
 
@@ -12942,7 +12942,7 @@ Call_000_3d35:
     ld a, $9f
     ld [$9c72], a
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00

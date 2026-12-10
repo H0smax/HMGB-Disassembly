@@ -285,7 +285,7 @@ jr_005_41cf:
     ld h, a
     ld b, [hl]
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     cp $02
     jr z, jr_005_4245
 
@@ -305,7 +305,7 @@ jr_005_41cf:
     ld a, b
     ld [$b8f9], a
     ld a, $01
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     jr jr_005_426d
 
 jr_005_4206:
@@ -314,7 +314,7 @@ jr_005_4206:
     ld a, b
     ld [$b8f8], a
     xor a
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     jr jr_005_426d
 
 jr_005_4216:
@@ -331,7 +331,7 @@ jr_005_4216:
     ld a, b
     ld [$b8f8], a
     xor a
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     jr jr_005_426d
 
 jr_005_4234:
@@ -340,7 +340,7 @@ jr_005_4234:
     ld a, b
     ld [$b8f9], a
     ld a, $01
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     jr jr_005_426d
 
 jr_005_4245:
@@ -353,7 +353,7 @@ jr_005_4245:
     ld a, b
     ld [$b8f8], a
     xor a
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     jr jr_005_426d
 
 jr_005_425c:
@@ -362,7 +362,7 @@ jr_005_425c:
     ld a, b
     ld [$b8f9], a
     ld a, $01
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     jr jr_005_426d
 
 Jump_005_426d:
@@ -3843,7 +3843,7 @@ jr_005_517e:
     ld a, [$cb84]
     or a
     call nz, Call_005_535f
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     call nz, Call_005_535f
     ld a, [wGrabbingDog3]

@@ -11466,7 +11466,7 @@ Jump_007_7300:
     xor a
     ld [$c611], a
     ld [$c620], a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld hl, $5da9
     ld a, $01
     call Call_000_1f96

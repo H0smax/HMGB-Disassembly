@@ -15,12 +15,12 @@ For reference, the compiled game should have the same md5 as the following one: 
 
 ## Detailed progress
 <!-- progress:readme_progress_start -->
-**Labels with a real name: 0.88%** (111 of 12637)
+**Labels with a real name: 0.97%** (123 of 12637)
 
 | Bank | Named | Total | % |
 | ---- | ----: | ----: | -: |
 | 00 | 88 | 1066 | 8.26% |
-| 01 | 8 | 519 | 1.54% |
+| 01 | 20 | 519 | 3.85% |
 | 02 | 1 | 583 | 0.17% |
 | 03 | 1 | 510 | 0.20% |
 | 04 | 1 | 378 | 0.26% |

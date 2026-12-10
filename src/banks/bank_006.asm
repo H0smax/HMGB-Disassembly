@@ -6038,7 +6038,7 @@ jr_006_5a5f:
     nop
     nop
     nop
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     jr nz, jr_006_5ace
 
@@ -6095,7 +6095,7 @@ jr_006_5ace:
     ret
 
 
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     jr nz, jr_006_5b15
 
@@ -6148,7 +6148,7 @@ jr_006_5b15:
     ret
 
 
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     jr nz, jr_006_5b3c
 
@@ -6182,7 +6182,7 @@ jr_006_5b3c:
     ret
 
 
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     jr nz, jr_006_5b6c
 

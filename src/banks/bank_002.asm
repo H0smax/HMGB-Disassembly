@@ -3010,8 +3010,8 @@ jr_002_4f7c:
     ld [$cb7c], a
     ld [$cb84], a
     ld [$cb82], a
-    ld [$cb89], a
-    ld [$cb4a], a
+    ld [wIsDogInFront_TBD], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ld [$c90d], a
     ld [$cb91], a
@@ -3439,7 +3439,7 @@ Jump_002_52ba:
     call Call_000_166a
     ld de, $0004
     call Call_000_19ac
-    ld a, [$cb89]
+    ld a, [wIsDogInFront_TBD]
     or a
     ret nz
 
@@ -3480,7 +3480,7 @@ Jump_002_5300:
     call Call_000_166a
     ld de, $00fc
     call Call_000_19ac
-    ld a, [$cb89]
+    ld a, [wIsDogInFront_TBD]
     or a
     ret nz
 
@@ -3521,7 +3521,7 @@ Jump_002_5346:
     call Call_000_166a
     ld de, $fc00
     call Call_000_19ac
-    ld a, [$cb89]
+    ld a, [wIsDogInFront_TBD]
     or a
     ret nz
 
@@ -3562,7 +3562,7 @@ Jump_002_538c:
     call Call_000_166a
     ld de, $0400
     call Call_000_19ac
-    ld a, [$cb89]
+    ld a, [wIsDogInFront_TBD]
     or a
     ret nz
 
@@ -3664,7 +3664,7 @@ jr_002_541a:
     call Call_000_166a
     ld de, $00fc
     call Call_000_19ac
-    ld a, [$cb89]
+    ld a, [wIsDogInFront_TBD]
     or a
     ret nz
 
@@ -3704,7 +3704,7 @@ Jump_002_546d:
     call Call_000_166a
     ld de, $0004
     call Call_000_19ac
-    ld a, [$cb89]
+    ld a, [wIsDogInFront_TBD]
     or a
     ret nz
 
@@ -3744,7 +3744,7 @@ Jump_002_54ae:
     call Call_000_166a
     ld de, $fc00
     call Call_000_19ac
-    ld a, [$cb89]
+    ld a, [wIsDogInFront_TBD]
     or a
     ret nz
 
@@ -3784,7 +3784,7 @@ Jump_002_54ef:
     call Call_000_166a
     ld de, $0400
     call Call_000_19ac
-    ld a, [$cb89]
+    ld a, [wIsDogInFront_TBD]
     or a
     ret nz
 

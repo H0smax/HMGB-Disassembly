@@ -594,7 +594,7 @@ jr_008_42c2:
     ld a, $01
     ld [$cb75], a
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00
@@ -701,7 +701,7 @@ jr_008_4350:
     ld a, $01
     ld [$cb75], a
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00
@@ -766,7 +766,7 @@ jr_008_4377:
 
 Jump_008_43a9:
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00
@@ -792,7 +792,7 @@ Jump_008_43a9:
 
 jr_008_43d0:
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00
@@ -841,7 +841,7 @@ jr_008_440c:
     ld a, $01
     ld [$cb75], a
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00
@@ -1012,7 +1012,7 @@ jr_008_44e5:
 
 jr_008_44f6:
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ld [$cb80], a
     ret
@@ -1020,7 +1020,7 @@ jr_008_44f6:
 
 Call_008_4501:
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00
@@ -1074,7 +1074,7 @@ jr_008_4538:
 
 
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00

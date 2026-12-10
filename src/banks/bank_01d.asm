@@ -10293,7 +10293,7 @@ jr_01d_707b:
     ld a, $1a
     ld [$c912], a
     ld a, $23
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $03
 
 Jump_01d_7100:
@@ -10344,7 +10344,7 @@ jr_01d_7135:
     ld [$cc16], a
     xor a
     ld [$cc17], a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     call Call_01d_7225
     ret
@@ -10387,7 +10387,7 @@ jr_01d_7192:
     ld a, $19
     call $16e3
     ld a, $20
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $03
     call Call_000_166a
     ld a, $1a
@@ -10435,7 +10435,7 @@ jr_01d_71c6:
     ld [$cc16], a
     xor a
     ld [$cc17], a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     call Call_01d_7225
     ld a, $3c
@@ -10890,7 +10890,7 @@ jr_01d_73b9:
     ld a, $1d
     ld [wTransitionRelated_TBD], a
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ld [$c800], a
     ld [$cb5a], a
@@ -11005,7 +11005,7 @@ jr_01d_74e8:
     ld a, $19
     call $16e3
     ld a, $20
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $03
     call Call_000_166a
     ld a, $1a
@@ -11046,7 +11046,7 @@ jr_01d_7551:
     ld [$cc16], a
     xor a
     ld [$cc17], a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ld a, $03
     call Call_000_18d2

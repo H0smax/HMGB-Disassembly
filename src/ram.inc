@@ -16,6 +16,7 @@ DEF sMaxEnergy_TBD EQU $b8ee
 DEF sCurrentMoneyL EQU $b8ef
 DEF sCurrentMoneyM EQU $b8f0
 DEF sCurrentMoneyH EQU $b8f1
+DEF sSelectedToolIndex_TBD EQU $b8fb
 DEF sHideInfoBox_TBD EQU $b906
 DEF sPointerCurrentSeasonRelated_L EQU $b912
 DEF sPointerCurrentSeasonRelated_H EQU $b913
@@ -37,6 +38,7 @@ DEF wMapOffset_TBD EQU $c90f
 DEF wCollisionRelated_TBD EQU $cb30
 DEF wCollisionRelated_2_TBD EQU $cb32
 DEF wCollisionRelated_3_TBD EQU $cb34
+DEF wHoldingItem_TBD EQU $cb4a
 DEF wTVRelated_TBD EQU $cb4c
 DEF wTransitionRelated_TBD EQU $cb4e
 DEF wTransitionRelated2_TBD EQU $cb4f
@@ -46,6 +48,7 @@ DEF wTVRelated_2_TBD EQU $cb5f
 DEF wGrabbingDog2_TBD EQU $cb60
 DEF wTVRelated_3_TBD EQU $cb78
 DEF wOutsideFarm EQU $cb81
+DEF wIsDogInFront_TBD EQU $cb89
 DEF wGrabbingDog3 EQU $cb8b
 DEF wCurrentYear EQU $cbdd
 DEF wCurrentSeason EQU $cbde

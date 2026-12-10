@@ -761,7 +761,7 @@ Call_00e_4487:
 
 
 jr_00e_44b7:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     ret nz
 
@@ -891,7 +891,7 @@ Jump_00e_4558:
     call Call_00e_52b1
 
 jr_00e_4582:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     jr nz, jr_00e_45a7
 
@@ -914,7 +914,7 @@ jr_00e_4582:
     jp z, Jump_00e_4705
 
 jr_00e_45a7:
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     ld hl, $b8f8
     add l
     ld l, a
@@ -939,7 +939,7 @@ jr_00e_45c8:
     cp $00
     ret nz
 
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     ld hl, $b8f8
     add l
     ld l, a
@@ -984,7 +984,7 @@ jr_00e_4606:
     call Call_000_1f96
 
 jr_00e_460e:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     jp nz, Jump_00e_46eb
 
@@ -1014,7 +1014,7 @@ jr_00e_4628:
     cp $0a
     jp z, Jump_00e_4705
 
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     ld hl, $b8f8
     add l
     ld l, a
@@ -1444,7 +1444,7 @@ jr_00e_48b3:
     ld a, $3c
     call $16e3
     ld a, $30
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $35
     call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $1a
@@ -1493,7 +1493,7 @@ jr_00e_48f8:
     ld a, $18
     call $16e3
     ld a, $01
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $35
     call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $1a
@@ -1509,7 +1509,7 @@ Call_00e_4931:
     ld a, [$cc75]
     or a
     call nz, Call_00e_4945
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     cp $30
     jr z, jr_00e_4982
 
@@ -1520,7 +1520,7 @@ Call_00e_4931:
 
 
 Call_00e_4945:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     cp $30
     jr z, jr_00e_4955
 
@@ -1587,7 +1587,7 @@ jr_00e_4982:
     ld a, $15
     call Call_000_166a
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $3d
     call $16e3
     ld a, $36
@@ -1603,7 +1603,7 @@ jr_00e_49b3:
     ld a, $3c
     call $16e3
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ld a, $36
     call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
@@ -1635,7 +1635,7 @@ Jump_00e_49e3:
     ld a, $32
     call $16e3
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $36
     call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
@@ -1664,13 +1664,13 @@ Jump_00e_4a06:
     ld a, $41
     call $16e3
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $36
     call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     ld a, [$cc19]
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld hl, $b8f8
     add l
     ld l, a
@@ -1688,7 +1688,7 @@ jr_00e_4a4a:
     ld a, $40
     call $16e3
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ld a, $36
     call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
@@ -1699,7 +1699,7 @@ jr_00e_4a4a:
     ld [$b9d8], a
     call Call_00e_50f0
     ld a, [$cc19]
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld hl, $b8f8
     add l
     ld l, a
@@ -1713,7 +1713,7 @@ jr_00e_4a4a:
 
 jr_00e_4a84:
     ld a, [$cc19]
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld hl, $b8f8
     add l
     ld l, a
@@ -1740,13 +1740,13 @@ Jump_00e_4aa0:
     ld a, $32
     call $16e3
     xor a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $36
     call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $08
     ld [$c912], a
     ld a, [$cc19]
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld hl, $b8f8
     add l
     ld l, a
@@ -1770,7 +1770,7 @@ Jump_00e_4ad6:
     ld [$cc16], a
     xor a
     ld [$cc17], a
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld [$c620], a
     ret
 
@@ -3938,7 +3938,7 @@ jr_00e_56e9:
     ld h, $28
 
 Jump_00e_5712:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     jr nz, jr_00e_571f
 
@@ -5242,7 +5242,7 @@ Jump_00e_5ec0:
     ret
 
 
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     ld [$cc19], a
     ld hl, $b8f8
     add l
@@ -5253,7 +5253,7 @@ Jump_00e_5ec0:
     ld a, [hl]
     ld [$cc1a], a
     ld a, $02
-    ld [$b8fb], a
+    ld [sSelectedToolIndex_TBD], a
     ld a, $01
     ld [$c60d], a
     ld a, $03
@@ -5261,7 +5261,7 @@ Jump_00e_5ec0:
     ld a, $40
     call $16e3
     ld a, $32
-    ld [$cb4a], a
+    ld [wHoldingItem_TBD], a
     ld a, $35
     call EventSeasonWeatherRelatedSwitchROMBankRAM_TBD
     ld a, $1a
@@ -5297,7 +5297,7 @@ Jump_00e_5ec0:
 
 
 Jump_00e_5f4a:
-    ld a, [$cb4a]
+    ld a, [wHoldingItem_TBD]
     or a
     jr nz, jr_00e_5fb2
 
@@ -5308,7 +5308,7 @@ Jump_00e_5f4a:
     call Call_000_191c
     call Call_000_1526
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00
@@ -5359,7 +5359,7 @@ jr_00e_5fa7:
 
 jr_00e_5fb2:
     ld hl, $b8f8
-    ld a, [$b8fb]
+    ld a, [sSelectedToolIndex_TBD]
     add l
     ld l, a
     ld a, $00
